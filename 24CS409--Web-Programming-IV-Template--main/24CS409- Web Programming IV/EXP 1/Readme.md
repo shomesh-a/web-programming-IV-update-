@@ -103,5 +103,6 @@ Sample reference UI for the expected Travel Management System output.
 
 Result
 Thus, the introduction to MERN Stack for the Travel Management System was successfully studied. The basic backend server was created using Node.js and Express.js, and MongoDB was used to store travel destination details.
+
 Date of Submission
-16/12/2026
+DD/MM/YYYY
