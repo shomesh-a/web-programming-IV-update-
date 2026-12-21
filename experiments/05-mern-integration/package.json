@@ -1,0 +1,1 @@
+{"name":"travelmate-experiment-05-mern-integration","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite"},"dependencies":{"@vitejs/plugin-react":"latest","axios":"^1.22.0","vite":"latest","react":"latest","react-dom":"latest"}}
