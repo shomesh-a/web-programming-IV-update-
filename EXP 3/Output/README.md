@@ -1,6 +1,4 @@
 # Output — Experiment 3
 
-Place your actual UI screenshots here after running `EXP 3/Source Code/frontend/`:
-- `output1.png` — TravelMate Dashboard (`Overview`)
-- `output2.png` — Explore Destinations & Destination Details page
-- `output3.png` — Trip Budget Plans & Travel Videos pages
+## Captured Screenshots
+- `exp3-react-frontend.png` — Live TravelMate React + Vite Dashboard (`http://localhost:5173/dashboard`) rendering the sidebar navigation, hero search banner, and popular destination cards fetched from the backend.

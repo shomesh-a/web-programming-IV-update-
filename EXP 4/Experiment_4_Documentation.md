@@ -112,8 +112,8 @@ module.exports = router;
 ## 5. OUTPUT
 - Registering or logging in returns a signed JWT and redirects the user to `/dashboard`.
 - Accessing `/dashboard` or `/profile` without a token redirects to `/`.
-- Calling `GET /api/users/me` with `Authorization: Bearer <token>` returns the authenticated user profile.
-- Actual screenshots should be saved in `EXP 4/Output/`.
+- Calling `GET /api/users/me` with `Authorization: Bearer <token>` returns HTTP `200` with the authenticated user profile.
+- **Captured Screenshot:** [`Output/exp4-jwt-authentication.png`](./Output/exp4-jwt-authentication.png) — Authenticated TravelMate Profile page guarded by `Protected` and `AuthContext`.
 
 ---
 

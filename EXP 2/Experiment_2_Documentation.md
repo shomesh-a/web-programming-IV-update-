@@ -120,11 +120,11 @@ module.exports = router;
 ---
 
 ## 5. OUTPUT
-- `GET /api/destinations` returns HTTP `200` with `{ "success": true, "data": [...] }`.
+- `GET /api/destinations` returns HTTP `200` with `{ "success": true, "data": [...] }` containing destination records from MongoDB Atlas (`Ooty`, `Kodaikanal`, `Goa`, `Munnar`).
 - `POST /api/destinations` returns HTTP `201` with the created document.
 - `GET /api/destinations/search?name=<query>` returns matching destinations.
 - `DELETE /api/destinations/:id` returns HTTP `200` on deletion or `404` if not found.
-- Actual API test screenshots should be saved in `EXP 2/Output/`.
+- **Captured Screenshot:** [`Output/exp2-rest-api.png`](./Output/exp2-rest-api.png) — Live `GET /api/destinations` JSON response from Express & MongoDB Atlas.
 
 ---
 

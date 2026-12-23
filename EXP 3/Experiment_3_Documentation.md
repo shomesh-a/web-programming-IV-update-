@@ -95,7 +95,7 @@ function useData(path) {
 ## 5. OUTPUT
 - Running `npm run dev` starts Vite on `http://localhost:5173`.
 - Users can navigate seamlessly across Overview, Destinations, Destination Details, Budget Plans, Travel Videos, and Profile pages.
-- Actual browser screenshots should be saved in `EXP 3/Output/`.
+- **Captured Screenshot:** [`Output/exp3-react-frontend.png`](./Output/exp3-react-frontend.png) — Live TravelMate React Dashboard displaying popular destinations.
 
 ---
 
