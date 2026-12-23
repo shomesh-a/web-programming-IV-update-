@@ -92,10 +92,10 @@ const submitVideo = async e => {
 ---
 
 ## 5. OUTPUT
-- Submitting mismatched passwords or a password shorter than 8 characters displays an inline `.form-error` alert without sending a request.
+- Submitting mismatched passwords in the registration form displays the inline `.form-error` alert (`Passwords do not match.`) without sending a request.
 - Submitting invalid credentials displays the backend's `401` message (`Email or password is incorrect.`).
 - Selecting a local video file or omitting a URL in Travel Videos displays a clear validation error.
-- Actual screenshots should be saved in `EXP 5/Output/`.
+- **Captured Screenshot:** [`Output/exp5-form-validation.png`](./Output/exp5-form-validation.png) — Live React form validation error alert.
 
 ---
 

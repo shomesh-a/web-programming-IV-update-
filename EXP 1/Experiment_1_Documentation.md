@@ -113,10 +113,9 @@ createRoot(document.getElementById('root')).render(
 ---
 
 ## 5. OUTPUT
-- When the backend server starts with a valid `.env`, the console logs `MongoDB Connected Successfully!` and `TravelMate Server running on port 5000`.
-- Visiting `http://localhost:5000/api/test` returns `{ "success": true, "message": "TravelMate Backend is working!" }`.
-- Visiting `http://localhost:5173` loads the TravelMate React application.
-- Actual execution screenshots should be saved in `EXP 1/Output/`.
+- When the backend server starts (`node server.js`), `GET http://localhost:5000/api/test` returns `{ "success": true, "message": "TravelMate Backend is working!" }`.
+- Visiting `http://localhost:5173` loads the TravelMate React + Vite application.
+- **Captured Screenshot:** [`Output/exp1-mern-application.png`](./Output/exp1-mern-application.png) — Live TravelMate application interface.
 
 ---
 
